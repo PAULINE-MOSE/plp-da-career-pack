@@ -8,8 +8,8 @@ This repository collects the evidence for my job search after the PLP Data Analy
 | | |
 |---|---|
 | **GitHub profile** | https://github.com/PAULINE-MOSE |
-| **LinkedIn profile** | YOUR-PROFILE-URL |
-| **LinkedIn capstone post** | YOUR-POST-URL |
+| **LinkedIn profile** | https://www.linkedin.com/in/pauline-magembe-932089329/ |
+| **LinkedIn capstone post** | https://lnkd.in/p/d2pAfUJA |
 | **CV (PDF)** | [cv/Pauline_Mose_CV.pdf](cv/Pauline_Mose_CV.pdf) |
 | **Interview preparation** | [interview_prep.md](interview_prep.md) |
 | **Mock interview reflection** | [mock_interview_reflection.md](mock_interview_reflection.md) |
